@@ -1,0 +1,3 @@
+println("ROOT=" + rootProject.projectDir)
+println("ROOT_ABS=" + rootProject.projectDir.absolutePath)
+println("ROOT_CANON=" + rootProject.projectDir.canonicalPath)

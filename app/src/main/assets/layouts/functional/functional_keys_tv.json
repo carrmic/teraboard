@@ -1,0 +1,7 @@
+// Empty functional layout for the TV layouts: a lone placeholder row means
+// "no extra keys on the sides and no generated bottom row"; the main layout defines everything.
+[
+  [
+    { "type": "placeholder" }
+  ]
+]

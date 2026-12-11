@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ~46% wide; with height scale 0.79 → aspect ≈ 2.05 (reference Lean floating panel). -->
+    <fraction name="config_one_handed_mode_width">46%</fraction>
+</resources>
