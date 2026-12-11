@@ -4,19 +4,15 @@ TeraBoard is an on-screen keyboard for Android devices, including phones, tablet
 
 ## What it does
 
-- It works with touch, and with a D-pad or TV remote.
-- The D-pad moves a highlight from key to key, and OK presses the highlighted key.
-- Holding the spacebar and sliding moves the cursor.
-- Holding the spacebar still starts a highlight, and sliding then selects text.
-- The remote D-pad moves the key highlight. It does not select text.
-- With Shift on, the on-screen arrow keys highlight text as they move.
-- Lean is a straight grid. Classic is staggered like a phone keyboard.
-- It includes symbols, colors, and layout choices.
-- After it is turned on and selected, it is the keyboard the device uses.
+TeraBoard can be used with a finger, or with a remote or D-pad. On a remote, the arrows move a highlight from key to key, and OK types the highlighted key.
+
+On a touchscreen, holding the spacebar and sliding moves the cursor. If the finger stays still while the spacebar is held, the keyboard switches to highlighting, and sliding then selects the text.
+
+Keyboard style can be Lean, a straight grid, or Classic, which is staggered like a phone keyboard. Colors and the symbol pages are in Settings.
 
 ## What it is for
 
-It is for typing on Android devices, with easy cursor movement and text highlighting.
+It is for typing on Android phones, tablets, and TV devices, including moving the cursor and highlighting text from the spacebar.
 
 ## Install
 
