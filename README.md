@@ -8,7 +8,8 @@ TeraBoard is an on-screen keyboard for Android devices, including phones, tablet
 - The D-pad moves a highlight from key to key, and OK presses the highlighted key.
 - Holding the spacebar and sliding moves the cursor.
 - Holding the spacebar still starts a highlight, and sliding then selects text.
-- With Shift on, D-pad or arrow movement highlights text.
+- The remote D-pad moves the key highlight. It does not select text.
+- With Shift on, the on-screen arrow keys highlight text as they move.
 - Lean is a straight grid. Classic is staggered like a phone keyboard.
 - It includes symbols, colors, and layout choices.
 - After it is turned on and selected, it is the keyboard the device uses.
