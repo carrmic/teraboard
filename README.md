@@ -1,22 +1,26 @@
 # TeraBoard
 
-TeraBoard is an on-screen keyboard for Android TV devices, including NVIDIA Shield and the Solaris boombox. It is based on HeliBoard.
+TeraBoard is an on-screen keyboard for Android devices, including phones, tablets, and Android TV devices. It is based on HeliBoard.
 
 ## What it does
 
-- It lets you type with a TV remote.
+- It works with touch, and with a D-pad or TV remote.
+- The D-pad moves a highlight from key to key, and OK presses the highlighted key.
+- Holding the spacebar and sliding moves the cursor.
+- Holding still after that can start a highlight, and sliding then selects text.
+- With Shift on, spacebar cursor movement and D-pad movement highlight text.
 - Lean is a straight grid. Classic is staggered like a phone keyboard.
-- It includes symbols, colors, and TV layout choices.
+- It includes symbols, colors, and layout choices.
 - After it is turned on and selected, it is the keyboard the device uses.
 
 ## What it is for
 
-It is for typing on a TV or boombox with a remote, using either the Lean grid or the Classic staggered layout.
+It is for typing on Android devices, with easy cursor movement and text highlighting.
 
 ## Install
 
 1. Download `TeraBoard_4.2.86.apk` from the Releases page.
-2. Install it on the Android TV device.
+2. Install it on the Android device.
 3. Turn TeraBoard on in the keyboard settings, and choose it as the keyboard.
 
 ## Credit and license
