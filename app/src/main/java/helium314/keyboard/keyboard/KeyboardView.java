@@ -814,8 +814,22 @@ public class KeyboardView extends View {
                 }
                 break;
             case RIGHT:
+                if (!wrap) {
+                    // Wrap off: another right at the row edge lands on Enter and stays there.
+                    final Key enter = findActionKey();
+                    if (mFocusedKey == enter) return true;
+                    if (col == currentRow.size() - 1) {
+                        if (enter == null) return true;
+                        final Key old = mFocusedKey;
+                        mFocusedKey = enter;
+                        invalidateKey(old);
+                        invalidateKey(enter);
+                        return true;
+                    }
+                    col++;
+                    break;
+                }
                 if (col == currentRow.size() - 1) {
-                    if (!wrap) return true;
                     col = 0;
                 } else {
                     col++;

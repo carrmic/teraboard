@@ -16,7 +16,7 @@ It is for typing on Android phones, tablets, and TV devices, including moving th
 
 ## Install
 
-1. Download `TeraBoard_4.2.86.apk` from the Releases page.
+1. Download `TeraBoard_4.2.87.apk` from the Releases page.
 2. Install it on the Android device.
 3. Turn TeraBoard on in the keyboard settings, and choose it as the keyboard.
 

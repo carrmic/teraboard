@@ -13,8 +13,8 @@ android {
         applicationId = "com.teraboard.keyboard"
         minSdk = 21
         targetSdk = 37
-        versionCode = 4287
-        versionName = "4.2.86"
+        versionCode = 4288
+        versionName = "4.2.87"
         ndk {
             abiFilters.clear()
             abiFilters.addAll(listOf("armeabi-v7a", "arm64-v8a", "x86", "x86_64"))
